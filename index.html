@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07110d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Crypto Scanner PRO">
+  <title>Crypto Scanner PRO</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="brand"><span class="orb">◆</span><div><h1>CRYPTO SCANNER <b>PRO</b></h1><p>BNB SMART CHAIN · PUBLIC DATA</p></div></div>
+      <span class="status" id="status">ROZŁĄCZONY</span>
+    </header>
+    <section class="hero">
+      <div><small>OSTATNI BLOK</small><strong id="block">—</strong></div>
+      <div><small>WYKRYTE ADRESY</small><strong id="count">0</strong></div>
+      <div><small>DODATNIE SALDO BNB</small><strong id="positive">0</strong></div>
+    </section>
+    <section class="controls">
+      <div class="section-title"><h2>Skaner sieci</h2><span>CHAIN ID 56</span></div>
+      <p class="hint">Skanowanie najnowszych transakcji publicznych. Działa, gdy ta strona jest otwarta.</p>
+      <div class="buttons">
+        <button id="start" class="primary">▶ URUCHOM SKAN</button>
+        <button id="stop" class="secondary" disabled>■ ZATRZYMAJ</button>
+      </div>
+      <div class="progress"><div id="bar"></div></div>
+      <p class="small" id="message">Gotowy do połączenia z BNB Smart Chain.</p>
+    </section>
+    <section class="results">
+      <div class="section-title"><h2>Wykryte portfele</h2><button id="clear" class="text-btn">WYCZYŚĆ</button></div>
+      <div class="table-head"><span>ADRES</span><span>BNB</span><span>USDT</span></div>
+      <div id="wallets" class="wallets"><div class="empty">Uruchom skaner, aby zebrać adresy z nowych transakcji.</div></div>
+    </section>
+    <footer>Crypto Scanner PRO · Nie przechowuje kluczy prywatnych ani fraz odzyskiwania.<br>Salda i adresy są publicznymi danymi blockchain.</footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
